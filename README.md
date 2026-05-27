@@ -1,2 +1,2 @@
-# Informática-IF-Goiano-2026-Campus-Campos-Belos
+# Mirai Trunks DBZ africano
 Repositório de teste IF Goiano 2026 
